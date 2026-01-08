@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お問い合わせ - ミリンダ</title>
+<link rel="stylesheet" id="elementor-frontend-css" href="stylesheet_20.css" type="text/css">
+<link rel="stylesheet" id="farmart-css" href="stylesheet_6.css" type="text/css">
+<link rel="stylesheet" id="bootstrap-css" href="stylesheet_9.css" type="text/css">
+<style>
+body {
+    font-family: "Montserrat", Arial, sans-serif;
+    font-weight: 500;
+    color: #115489;
+    margin: 0;
+    padding: 0;
+}
+:root {
+    --fm-background-color-primary: #26c4fc;
+    --fm-color-primary: #26c4fc;
+    --fm-background-color-secondary: #115489;
+    --fm-color-secondary: #115489;
+    --fm-background-text-color-primary: #fff;
+    --fm-background-text-color-secondary: #fff;
+}
+.contact-container {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+.contact-title {
+    font-size: 32px;
+    color: #115489;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: 600;
+}
+.contact-form {
+    margin-top: 30px;
+}
+.form-group {
+    margin-bottom: 25px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #115489;
+    font-weight: 500;
+    font-size: 14px;
+}
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: "Montserrat", Arial, sans-serif;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #26c4fc;
+}
+.form-group textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+.submit-btn {
+    background-color: #115489;
+    color: #fff;
+    padding: 14px 40px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 100%;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+.submit-btn:hover {
+    background-color: #26c4fc;
+}
+.submit-btn:active {
+    transform: scale(0.98);
+}
+.contact-info {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 2px solid #e5e7eb;
+}
+.contact-info h3 {
+    color: #115489;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+.contact-info p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+.contact-info a {
+    color: #26c4fc;
+    text-decoration: none;
+}
+.contact-info a:hover {
+    text-decoration: underline;
+}
+.success-message {
+    display: none;
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+<div id="page" class="site">
+    <header id="site-header" class="site-header">
+        <div class="header-main has-center">
+            <div class="header-container farmart-container">
+                <div class="header-wrapper">
+                    <div class="header-items header-items--left">
+                        <div class="site-branding">
+                            <a href="index.html" class="logo">
+                                <img src="images/logo.png" alt="Mirinda" width="170" height="50">
+                            </a>
+                            <p class="site-title">
+                                <a href="index.html" rel="home">ミリンダ</a>
+                            </p>
+                            <p class="site-description">爽やかな炭酸ソフトドリンク</p>
+                        </div>
+                    </div>
+                    <div class="header-items header-items--center">
+                        <div class="farmart-products-search search-products no-margin"></div>
+                    </div>
+                    <div class="header-items header-items--right">
+                        <div class="header-element header-element--header-bar">
+                            <div class="header-bar__box-content">
+                                <a href="#">0901-778-775</a><br>
+                                コンサルティング＆サポートセンター
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="header-bottom has-center menu-center">
+                <div class="header-container farmart-container">
+                    <div class="header-wrapper">
+                        <div class="header-items header-items--center">
+                            <nav id="primary-menu" class="main-navigation primary-navigation">
+                                <ul id="menu-primary-menu" class="farmart-main-menu main-navigation fm-main-menu--has-effect">
+                                    <li class="menu-item"><a href="index.html">ミリンダの物語</a></li>
+                                    <li class="menu-item"><a href="index.html">店</a></li>
+                                    <li class="menu-item"><a href="index.html">プロモーション</a></li>
+                                    <li class="menu-item"><a href="index.html">ニュース</a></li>
+                                    <li class="menu-item"><a href="contact.html">お問い合わせ</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div id="content" class="site-content">
+        <div class="contact-container">
+            <h1 class="contact-title">お問い合わせ</h1>
+            <div class="success-message" id="successMessage">
+                お問い合わせありがとうございます。内容を確認次第、ご連絡いたします。
+            </div>
+            <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name">お名前 <span style="color: red;">*</span></label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">メールアドレス <span style="color: red;">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">件名 <span style="color: red;">*</span></label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">メッセージ <span style="color: red;">*</span></label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">送信する</button>
+            </form>
+            <div class="contact-info">
+                <h3>お問い合わせ先</h3>
+                <p><strong>ホットライン:</strong> <a href="tel:0901-778-775">0901-778-775</a></p>
+                <p><strong>メールアドレス:</strong> <a href="mailto:lienhe@mirinda.com">lienhe@mirinda.com</a></p>
+                <p><strong>オフィス:</strong> 5 Phan Xich Long、5区、フーニャン地区、ホーチミン市。</p>
+            </div>
+        </div>
+    </div>
+
+    <footer id="colophon" class="site-footer">
+        <div class="footer-main site-info">
+            <div class="container">
+                <div class="footer-items footer-center">
+                    <div class="copyright">
+                        著作権 © 2024 <strong><a href="index.html">ミリンダ</a></strong>。全著作権所有。
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<script>
+function handleSubmit(event) {
+    event.preventDefault();
+    
+    // フォームの値を取得
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const subject = document.getElementById('subject').value;
+    const message = document.getElementById('message').value;
+    
+    // モック送信（実際の送信処理は実装されていません）
+    console.log('お問い合わせ内容:', { name, email, subject, message });
+    
+    // 成功メッセージを表示
+    document.getElementById('successMessage').style.display = 'block';
+    
+    // フォームをリセット
+    document.getElementById('contactForm').reset();
+    
+    // 成功メッセージまでスクロール
+    document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    
+    // 3秒後に成功メッセージを非表示
+    setTimeout(function() {
+        document.getElementById('successMessage').style.display = 'none';
+    }, 5000);
+}
+</script>
+</body>
+</html>
+
